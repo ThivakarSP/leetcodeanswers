@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Synced using [
 - [4284-smallest-stable-index-i](./4284-smallest-stable-index-i)
 - [4285-smallest-stable-index-ii](./4285-smallest-stable-index-ii)
 - [4482-assign-umbrella-on-rainy-days](./4482-assign-umbrella-on-rainy-days)
+- [4485-count-dominant-elements](./4485-count-dominant-elements)
 
 ### Backtracking
 - [0017-letter-combinations-of-a-phone-number](./0017-letter-combinations-of-a-phone-number)
