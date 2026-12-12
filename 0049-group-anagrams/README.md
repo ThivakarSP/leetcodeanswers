@@ -1,6 +1,6 @@
 # [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
 
-**Difficulty**: 🟢 Easy
+**Difficulty**: ð¢ Easy
 
 **Topics**: `Array` `Hash Table` `String` `Sorting`
 
@@ -79,5 +79,29 @@ Sort each string to create a canonical key and store strings in a hash map keyed
 ---
 
 *Solved on: 12/12/2026*
+
+---
+
+## Version 2
+
+**Language**: Java
+
+**Runtime**: `21 ms` (11.65%)
+
+**Memory**: `49.4 MB` (33.65%)
+
+*Solved on: 12/12/2026*
+
+### References (v2)
+
+**Approach**: Hash Table
+
+**Time Complexity**: O\(N*K\)
+
+**Space Complexity**: O\(N*K\)
+
+**Notes**:
+Counts characters to build a frequency signature for each string and stores strings in a hash map keyed by that signature; runs in linear time over all characters and uses linear extra space for the map and keys.
+
 
 *Auto-synced by [CodeTrail](https://github.com/ThivakarSP/CodeTrail)*
