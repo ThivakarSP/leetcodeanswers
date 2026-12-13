@@ -113,6 +113,9 @@ A collection of LeetCode questions to ace the coding interview! - Synced using [
 - [0739-daily-temperatures](./0739-daily-temperatures)
 - [1737-maximum-nesting-depth-of-the-parentheses](./1737-maximum-nesting-depth-of-the-parentheses)
 
+### String
+- [0191-number-of-1-bits](./0191-number-of-1-bits)
+
 ### Tree
 - [0094-binary-tree-inorder-traversal](./0094-binary-tree-inorder-traversal)
 - [0100-same-tree](./0100-same-tree)
