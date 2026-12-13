@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Synced using [
 ## LeetCode Topics
 
 ### Array
+- [0242-valid-anagram](./0242-valid-anagram)
 - [0304-range-sum-query-2d-immutable](./0304-range-sum-query-2d-immutable)
 - [0864-image-overlap](./0864-image-overlap)
 - [0866-rectangle-overlap](./0866-rectangle-overlap)
