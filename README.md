@@ -41,6 +41,9 @@ A collection of LeetCode questions to ace the coding interview! - Synced using [
 ### Breadth-First Search
 - [0662-maximum-width-of-binary-tree](./0662-maximum-width-of-binary-tree)
 
+### Brute Force
+- [2227-sum-of-subarray-ranges](./2227-sum-of-subarray-ranges)
+
 ### Depth-First Search
 - [2347-count-nodes-equal-to-average-of-subtree](./2347-count-nodes-equal-to-average-of-subtree)
 
